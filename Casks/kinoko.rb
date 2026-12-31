@@ -1,6 +1,6 @@
 cask "kinoko" do
-  version "0.1.4"
-  sha256 "f32d6921ac1c44e76c0bdb2ada8e2d4dde11cf349638b28a2600c10ec956a398"
+  version "0.1.5"
+  sha256 "3a4db9a003c39bfe1dee89f0fe073603838f2c518a7ca7ba798a3211e4d8d5f8"
 
   url "https://github.com/alextacho/kinoko/releases/download/v#{version}/Kinoko-#{version}.dmg"
   name "Kinoko"
